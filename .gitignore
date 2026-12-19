@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+MVS/
+data/
+*.ini
+*.zip
+*.exe
+*.spec
+build/
+dist/
+release/
+密码.txt
